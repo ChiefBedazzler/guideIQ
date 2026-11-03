@@ -1,0 +1,42 @@
+{
+  "name": "guideiq-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@emotion/css": "^11.13.5",
+    "@tiptap/extension-link": "3.32.0",
+    "@tiptap/extension-table": "3.32.0",
+    "@tiptap/extension-text-align": "3.32.0",
+    "@tiptap/extension-underline": "3.32.0",
+    "@tiptap/pm": "3.32.0",
+    "@tiptap/react": "3.32.0",
+    "@tiptap/starter-kit": "3.32.0",
+    "@workday/canvas-kit-react": "15.0.6",
+    "@workday/canvas-kit-react-fonts": "15.0.6",
+    "@workday/canvas-kit-styling": "15.0.6",
+    "@workday/canvas-system-icons-web": "4.0.4",
+    "@workday/canvas-tokens-web": "4.3.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-router-dom": "^7.15.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "4.7.0",
+    "typescript": "^5.7.3",
+    "vite": "5.4.21"
+  },
+  "overrides": {
+    "use-resize-observer": {
+      "react": "$react",
+      "react-dom": "$react-dom"
+    }
+  }
+}
